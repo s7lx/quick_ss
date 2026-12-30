@@ -126,7 +126,7 @@ install_besttrace()
 {
 	pushd /usr/bin
 	sudo wget $dm/besttrace -O /usr/bin/besttrace
-        sudo wget $dm/besttrace.lic -O /usr/bin/besttrace.lic
+    sudo wget $dm/besttrace.lic -O /usr/bin/besttrace.lic
 	sudo chown root besttrace
 	sudo chmod 4755 besttrace
 	popd
@@ -208,6 +208,8 @@ install_ipipdb()
 	pushd /var/setup_ss/quick_ss
 	sudo cp ipip_read /usr/bin/
 	sudo chmod 755 /usr/bin/ipip_read
+	
+	sudo wget $dm/ipapi.token -O /etc/ipapi.token
 	popd
 }
 install_brdgrd()
